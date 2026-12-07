@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Road trip em família a Espanha, 15 a 20 de janeiro de 2027: roteiro, orçamento e confirmação de presença.">
+<meta property="og:title" content="Road Trip Espanha 2027">
+<meta property="og:description" content="Roteiro, orçamento por família e confirmação de presença. 15 a 20 de janeiro de 2027.">
+<meta property="og:image" content="img/palacio.jpg">
+<title>Road Trip Espanha 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: caravan road strip on top, then day-by-day guide, budget simulator, checklists */
+:root{--bg:#f6f3ee;--card:#fffdf9;--ink:#1d2433;--mute:#667085;--line:#e4ddd0;--red:#c8352b;--gold:#e8a317;--blue:#1f4e79;--snow:#e8f1f8;--ok:#2f7d4f;--road:#3a4150;
+--fd:'Bricolage Grotesque',system-ui,sans-serif;--fb:'DM Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141922;--card:#1c2330;--ink:#eef0f4;--mute:#9aa4b5;--line:#2c3547;--red:#ee6a5f;--gold:#f0b94a;--blue:#7db3e3;--snow:#1a2a3a;--ok:#5fc08a;--road:#0d1118;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141922;--card:#1c2330;--ink:#eef0f4;--mute:#9aa4b5;--line:#2c3547;--red:#ee6a5f;--gold:#f0b94a;--blue:#7db3e3;--snow:#1a2a3a;--ok:#5fc08a;--road:#0d1118;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb)}
+h1,h2,h3{font-family:var(--fd);text-wrap:balance;margin:0;line-height:1.1}
+button,select,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+</style>
+</head>
+<body>
+<style>
+.top{background:linear-gradient(180deg,#9cc8ea 0%,#dff0fb 70%);color:#1d2433;padding:22px 0 0;position:relative;overflow:hidden}
+:root[data-theme="dark"] .top{background:linear-gradient(180deg,#16233a,#24395a);color:#eef0f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .top{background:linear-gradient(180deg,#16233a,#24395a);color:#eef0f4}}
+.top .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.8}
+.bigdate{font:800 clamp(40px,11vw,76px)/1 var(--fd);letter-spacing:-.01em;margin:6px 0 4px;text-wrap:balance}
+.bigdate span{color:var(--red);white-space:nowrap}
+.top h1{font-size:clamp(22px,5vw,32px);font-weight:700;margin:6px 0 6px}
+.top p{margin:0;font-size:17px}
+.mount{position:absolute;right:-30px;top:6px;width:340px;max-width:70%;opacity:.28;pointer-events:none}
+.count-line{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 8px}
+.chip{background:rgba(255,255,255,.75);color:#1d2433;border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+:root[data-theme="dark"] .chip{background:rgba(255,255,255,.14);color:#eef0f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip{background:rgba(255,255,255,.14);color:#eef0f4}}
+.roadscroll{overflow-x:auto;padding-top:6px;position:relative;scrollbar-width:thin}
+.convoy{display:flex;gap:18px;align-items:flex-end;min-width:min-content;padding:0 16px 0}
+.fam{flex:none;width:210px;text-align:center;position:relative}
+.fam svg{width:210px;height:auto;display:block}
+.fam .nm{font:700 14px var(--fd);margin-top:2px;overflow-wrap:anywhere}
+.fam .ct{font-size:12px;opacity:.8;margin-bottom:6px}
+.fam .rm{position:absolute;top:0;right:0;border:0;background:rgba(0,0,0,.45);color:#fff;border-radius:99px;width:24px;height:24px;cursor:pointer;line-height:1}
+.road{height:26px;background:var(--road);border-top:3px solid #5b6577;position:relative}
+.road::after{content:"";position:absolute;left:0;right:0;top:10px;border-top:3px dashed #f3d36b}
+.emptycar{font-size:15px;padding:18px 0;opacity:.85}
+.rsvpbox{background:var(--card);color:var(--ink);border-top:1px solid var(--line);padding:16px 0}
+.rsvpbox summary{cursor:pointer;font-weight:700;font-family:var(--fd);font-size:18px}
+.rsvpbox .hint{color:var(--mute);font-size:14px;margin:6px 0 10px}
+</style>
+<header class="top">
+<svg class="mount" viewBox="0 0 400 220" aria-hidden="true"><path d="M0 220 L90 90 L140 140 L220 30 L300 150 L340 110 L400 220Z" fill="#fff"/><path d="M220 30 L188 82 L210 74 L225 92 L242 72 L256 82Z" fill="#9cc8ea"/></svg>
+<div class="wrap" style="position:relative">
+<div class="kicker">Family road trip</div>
+<div class="bigdate">15 — 20 JAN 2027 <span>· ESPANHA</span></div>
+<h1>Quem vem connosco?</h1>
+<p>Madrid · Segóvia · Navacerrada · Sines → Madrid → Sines</p>
+<div class="count-line" id="countLine"><span class="chip" id="cFam">0 famílias</span><span class="chip" id="cPeople">0 pessoas</span><span class="chip" id="cSplit">0 adultos · 0 crianças</span></div>
+</div>
+<div class="roadscroll"><div class="convoy" id="convoy"><div class="emptycar" id="emptyCar">A carregar a caravana…</div></div></div>
+<div class="road"></div>
+<div class="rsvpbox"><div class="wrap">
+<details id="rsvpDetails"><summary>Confirmar a nossa presença</summary>
+<p class="hint" id="rsvpHint">Indica o nome da família e quem vai. Cada família aparece como um carro com caravana.</p>
+<div id="rsvpForm"></div>
+</details>
+</div></div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;padding:7px 13px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+nav a:hover,nav a:focus-visible{border-color:var(--red);outline:none}
+section{padding:34px 0 6px;scroll-margin-top:56px}
+.daynum{font:800 13px var(--fb);letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+section h2{font-size:clamp(26px,5.5vw,34px)}
+.date{color:var(--mute);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:4px 0 8px}
+.lead{color:var(--mute);margin:0 0 14px;max-width:36em}
+.meta{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px;margin:0 6px 10px 0}
+.tl{list-style:none;margin:10px 0 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 20px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--red)}
+.tl li{display:flow-root}
+.route{--w:200px;--sh:170px;position:absolute;right:0;top:0;pointer-events:none;z-index:1}
+.tl li:has(.route){padding-right:calc(var(--w) + 24px)}
+.tl li:has(.route.flip){padding-right:calc(var(--w) + var(--sh) + 24px)}
+.route .thumb{pointer-events:auto;cursor:zoom-in;display:block;width:var(--w);height:calc(var(--w) * .67);object-fit:cover;border:4px solid #fff;border-radius:6px;box-shadow:0 5px 14px rgba(0,0,0,.26);transform:rotate(2.5deg)}
+.route.flip{top:10px;right:var(--sh)}
+.route.flip .thumb{transform:rotate(-2.5deg)}
+@media (max-width:699px){.route{--w:160px;--sh:0px}.route.flip{right:6px;top:12px}}
+@media (max-width:480px){.route{--w:128px}}
+.lb{position:fixed;inset:0;background:rgba(10,14,22,.88);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+.rline{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.rline path{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1 7}
+.rline circle{fill:var(--red)}
+.tl time{font:700 13px var(--fb);color:var(--red);font-variant-numeric:tabular-nums}
+.tl b{display:block;font-size:17px}
+.tl span{color:var(--mute);font-size:15px}
+.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:14px;color:var(--mute);margin-top:8px}
+.snow{background:var(--snow);border-radius:16px;padding:20px 18px;margin-top:6px}
+.snow h3{font-size:20px;margin:18px 0 8px}
+.chk{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px}
+.chk label{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--ok);flex:none}
+.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
+.count{font:700 14px var(--fb);color:var(--blue)}
+.back{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.back td{padding:10px 14px;border-bottom:1px solid var(--line)}.back tr:last-child td{border:0}
+.back td:first-child{font-weight:700;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}
+.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0 4px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:16/10;background:linear-gradient(135deg,#bcd6ea,#e9f2f9);display:flex;align-items:center;justify-content:center;position:relative}
+:root[data-theme="dark"] .ph{background:linear-gradient(135deg,#243a55,#1a2a3a)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ph{background:linear-gradient(135deg,#243a55,#1a2a3a)}}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph svg{width:56px;opacity:.5}
+.pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.pb b{font:700 16px var(--fd)}
+.pb small{color:var(--mute)}
+.pb a{font-size:13px;font-weight:700;color:var(--blue)}
+.up{font-size:12px;color:var(--mute)}
+.up input{max-width:100%}
+</style>
+<nav aria-label="Secções"><div class="wrap">
+<a href="#d1">Dia 1</a><a href="#d2">Dia 2</a><a href="#d3">Dia 3</a><a href="#d4">Dia 4</a><a href="#d5">Dia 5</a><a href="#d6">Dia 6</a><a href="#alojamento">Alojamento</a><a href="#orcamento">Orçamento</a><a href="#preparativos">Preparativos</a>
+</div></nav>
+
+<main class="wrap">
+<p class="lead" style="margin-top:24px">Madrid é a base durante toda a viagem, sem mudar de hotel. Segóvia e a serra de Navacerrada ficam a menos de duas horas.</p>
+
+<section id="d1">
+<span class="daynum">Dia 01 · Sexta-feira · 15 de janeiro</span>
+<h2>A aventura começa</h2>
+<p class="lead" style="margin-top:8px">De Portugal a Madrid.</p>
+<span class="meta">700–750 km</span><span class="meta">Viagem com paragens</span>
+<ul class="tl">
+<li><time>07h00</time><b>Saída de Sines</b></li>
+<li><time>10h00</time><b>Pequeno-almoço e descanso</b></li>
+<li><time>13h30</time><b>Almoço na região de Mérida</b></li>
+<li><time>18h00</time><b>Chegada a Madrid e check-in</b></li>
+<li><time>19h30</time><b>Passeio pela Gran Vía e Plaza de España</b><div class="route "><img class="thumb" src="img/granvia.jpg" data-k="granvia" alt="Gran Vía de Madrid à noite"></div></li>
+<li><time>20h30</time><b>Primeiro jantar em Espanha</b></li>
+</ul>
+</section>
+
+<section id="d2">
+<span class="daynum">Dia 02 · Sábado · 16 de janeiro</span>
+<h2>Descobrir Madrid</h2>
+<p class="lead" style="margin-top:8px">Um dia dedicado à história, à gastronomia e à diversão com os miúdos.</p>
+<ul class="tl">
+<li><time>10h00</time><b>Palácio Real de Madrid</b><span>Visita às salas reais e aos interiores do palácio.</span><div class="route flip"><img class="thumb land" src="img/palacio.jpg" data-k="palacio" alt="Fachada do Palácio Real de Madrid com céu azul"></div></li>
+<li><time>12h00</time><b>Plaza Mayor e Puerta del Sol</b><span>Passeio pelo centro histórico e fotografias em família.</span><div class="route"><img class="thumb land" src="img/sol.jpg" data-k="sol" alt="Puerta del Sol, Madrid, com a estátua equestre e edifícios históricos"></div></li>
+<li><time>13h30</time><b>Almoço espanhol</b><span>Tapas, croquetes e especialidades locais.</span></li>
+<li><time>15h30</time><b>Museu das Ilusões de Madrid</b><span>Experiências interativas e fotografias divertidas.</span><div class="route flip"><img class="thumb land" src="img/ilusoes.jpg" data-k="ilusoes" alt="Sala de ilusão de ótica do Museu das Ilusões, com pessoas de tamanhos diferentes"></div></li>
+<li><time>17h30</time><b>Churros com chocolate quente</b><span>Uma pausa obrigatória numa viagem de inverno a Madrid.</span><div class="route"><img class="thumb" src="img/churros.jpg" data-k="churros" alt="Churro mergulhado em chocolate quente"></div></li>
+<li><time>20h00</time><b>Jantar e descanso no hotel</b></li>
+</ul>
+</section>
+
+<section id="d3">
+<span class="daynum">Dia 03 · Domingo · 17 de janeiro</span>
+<h2>Uma viagem à Idade Média</h2>
+<p class="lead" style="margin-top:8px">Segóvia: cidade medieval com um castelo de conto de fadas, ruas históricas e um impressionante aqueduto romano.</p>
+<span class="meta">~90 km por trajeto</span><span class="meta">1h15 estimada</span>
+<ul class="tl">
+<li><time>10h00</time><b>Aqueduto de Segóvia</b><span>Uma das grandes obras de engenharia do Império Romano.</span><div class="route flip"><img class="thumb" src="img/aqueduto.jpg" data-k="aqueduto" alt="Aqueduto romano de Segóvia com neve"></div></li>
+<li><time>11h00</time><b>Catedral e centro histórico</b><span>Ruas medievais e pequenas lojas tradicionais.</span><div class="route"><img class="thumb" src="img/segovia.jpg" data-k="segovia" alt="Catedral de Segóvia sobre a cidade, coberta de neve"></div></li>
+<li><time>13h00</time><b>Almoço tradicional</b><span>O famoso cochinillo asado, o leitão assado de Segóvia.</span></li>
+<li><time>15h00</time><b>Alcázar de Segóvia</b><span>Torres, armaduras, salas reais e vistas panorâmicas.</span></li>
+<li><time>17h00</time><b>Regresso a Madrid</b></li>
+</ul>
+</section>
+
+<section id="d4">
+<span class="daynum">Dia 04 · Segunda-feira · 18 de janeiro</span>
+<h2>Uma aventura na neve</h2>
+<p class="lead" style="margin-top:8px">Puerto de Navacerrada: esqui em família, com tempo para aprender, brincar e aproveitar a montanha.</p>
+<span class="meta">~60 km de Madrid</span><span class="meta">Altitude 1.858 m</span>
+<div class="snow">
+<ul class="tl" style="margin-top:0;border-color:var(--blue)">
+<li><time>07h30</time><b>Pequeno-almoço no hotel</b></li>
+<li><time>08h00</time><b>Saída de Madrid</b></li>
+<li><time>09h15</time><b>Chegada à estação de esqui</b><div class="route flip"><img class="thumb" src="img/mapa.jpg" data-k="mapa" alt="Mapa das pistas da estação de Navacerrada"></div></li>
+<li><time>09h30</time><b>Aluguer de equipamento</b></li>
+<li><time>10h00</time><b>Aula de iniciação ao esqui</b><div class="route"><img class="thumb" src="img/navacerrada.jpg" data-k="navacerrada" alt="Crianças a esquiar na estação de Navacerrada, com o teleférico ao fundo"></div></li>
+<li><time>12h30</time><b>Almoço na montanha</b></li>
+<li><time>13h30</time><b>Esqui e brincadeiras na neve</b></li>
+<li><time>16h00</time><b>Chocolate quente</b></li>
+<li><time>16h30</time><b>Regresso a Madrid</b></li>
+</ul>
+<h3>Checklist para a neve <span class="count" id="snowCount">0/8</span></h3>
+<ul class="chk" id="snowList"></ul>
+<div class="note">A abertura das pistas e as aulas ainda estão por confirmar. Confirma no site oficial da estação antes de sair de Madrid.</div>
+</div>
+</section>
+
+<section id="d5">
+<span class="daynum">Dia 05 · Terça-feira · 19 de janeiro</span>
+<h2>O melhor de Madrid</h2>
+<p class="lead" style="margin-top:8px">Futebol, natureza, compras e um jantar especial para terminar a viagem.</p>
+<ul class="tl">
+<li><time>10h00</time><b>Bernabéu</b><span>Estádio, museu e troféus do Real Madrid.</span><div class="route"><img class="thumb" src="img/bernabeu.jpg" data-k="bernabeu" alt="Relvado e bancadas do estádio Santiago Bernabéu"></div></li>
+<li><time>12h00</time><b>Parque do Retiro</b><span>Passeio pelo parque e possibilidade de andar de barco no lago.</span><div class="route flip"><img class="thumb" src="img/retiro.jpg" data-k="retiro" alt="Palácio de Cristal no Parque do Retiro ao entardecer, refletido no lago"></div></li>
+<li><time>15h00</time><b>Compras na Gran Vía</b><span>Lojas e cafés.</span><div class="route flip"><img class="thumb" src="img/granvia2.jpg" data-k="granvia2" alt="Placa do Metro Gran Vía ao pôr do sol"></div></li>
+<li><time>17h30</time><b>Rooftop panorâmico</b><span>O pôr do sol sobre a cidade.</span><div class="route"><img class="thumb" src="img/rooftop.jpg" data-k="rooftop" alt="Vista de Madrid ao pôr do sol, com a Gran Vía iluminada"></div></li>
+<li><time>20h00</time><b>Jantar especial de despedida</b></li>
+</ul>
+</section>
+
+<section id="d6">
+<span class="daynum">Dia 06 · Quarta-feira · 20 de janeiro</span>
+<h2>De volta a casa</h2>
+<table class="back" style="margin-top:12px"><tbody>
+<tr><td>08h00</td><td>Pequeno-almoço e check-out</td></tr>
+<tr><td>09h00</td><td>Saída de Madrid</td></tr>
+<tr><td>13h00</td><td>Almoço na região de Mérida</td></tr>
+<tr><td>17h00–18h30</td><td>Chegada estimada a Sines</td></tr>
+</tbody></table>
+<div class="note">Portugal tem menos uma hora do que a Espanha continental.</div>
+</section>
+
+<section id="alojamento">
+<h2>O nosso alojamento</h2>
+<p class="lead" style="margin-top:10px"><b>Apartamento familiar</b> com dois quartos e cozinha, na <b>zona de Chamartín</b>, com acesso ao metro e às principais vias rodoviárias.</p>
+<div class="note">A ideia é reservar cinco noites no mesmo alojamento, de preferência com estacionamento e cancelamento gratuito.</div>
+</section>
+</main>
+
+<style>
+.budget{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.comp{display:grid;gap:10px;margin:6px 0 4px}
+.comp .r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.comp label{font-weight:700;font-size:14px;min-width:84px}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.step button{width:40px;height:40px;border:0;background:transparent;font-size:20px;cursor:pointer}
+.step button:focus-visible,.seg button:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.step output{min-width:32px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.ages{display:flex;gap:8px;flex-wrap:wrap}
+.ages label{min-width:0;font-weight:500;display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--mute)}
+select,input[type=text]{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;min-height:40px}
+input[type=text]{width:100%;max-width:340px}
+.btn{border:0;background:var(--blue);color:#fff;font-weight:700;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer}
+:root[data-theme="dark"] .btn{color:#101722}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#101722}}
+.btn.alt{background:transparent;color:var(--blue);border:1px solid var(--blue)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0 18px}
+.seg button{font-weight:700;font-size:15px;padding:11px 6px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+:root[data-theme="dark"] .seg button[aria-pressed="true"]{color:#101722}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .seg button[aria-pressed="true"]{color:#101722}}
+.big{font:800 clamp(40px,10vw,60px) var(--fd);line-height:1;font-variant-numeric:tabular-nums}
+.sub{display:flex;gap:24px;flex-wrap:wrap;margin:10px 0 18px;color:var(--mute);font-size:14px}
+.sub b{display:block;color:var(--ink);font:700 20px var(--fd);font-variant-numeric:tabular-nums}
+.hb{display:grid;gap:10px;margin-top:6px}
+.hb .it{display:grid;grid-template-columns:1fr auto;gap:2px 10px}
+.hb .it .lab{font-weight:500}
+.hb .it .val{font-weight:700;font-variant-numeric:tabular-nums}
+.hb .trk{grid-column:1/-1;height:20px;background:var(--bg);border-radius:6px;overflow:hidden;position:relative}
+.hb .trk i{display:block;height:100%;border-radius:6px;transition:width .35s;min-width:3px}
+.hb .trk em{position:absolute;right:8px;top:0;font-style:normal;font-size:12px;line-height:20px;color:var(--mute);font-weight:700}
+.cmpt{margin:22px 0 4px;font-size:18px}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 14px}
+.prog i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+footer{margin:40px 0 0;padding:32px 0 40px;text-align:center;background:var(--blue);color:#fff}
+:root[data-theme="dark"] footer{color:#101722}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) footer{color:#101722}}
+footer b{font:800 24px var(--fd);display:block}
+</style>
+<div class="wrap">
+<section id="orcamento">
+<h2>Quanto vai custar para a tua família?</h2>
+<p class="lead" style="margin-top:10px">Indica quantos adultos e crianças vão e a idade de cada criança. O orçamento recalcula alojamento, comida, esqui, bilhetes, portagens e carros.</p>
+<div class="budget">
+<div id="budComp"></div>
+<div class="seg" role="group" aria-label="Nível de orçamento">
+<button type="button" data-lv="0" aria-pressed="true">Económico</button>
+<button type="button" data-lv="1" aria-pressed="false">Intermédio</button>
+<button type="button" data-lv="2" aria-pressed="false">Confortável</button>
+</div>
+<div class="kicker" style="color:var(--mute);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700">Orçamento total da família</div>
+<div class="big" id="total">1800 €</div>
+<div class="sub"><div><b id="pp">360 €</b>Por pessoa</div><div><b id="pd">300 €</b>Por dia, família</div><div><b id="cars">1</b>Carros (5 lugares)</div></div>
+<h3 style="font-size:18px">Para onde vai o dinheiro</h3>
+<div class="hb" id="rows"></div>
+<h3 class="cmpt">Comparação dos três níveis</h3>
+<div class="hb" id="cmp"></div>
+<div class="note">Estimativas de planeamento, sem compras pessoais e sem reservas confirmadas. Crianças até 2 anos não pagam esqui nem bilhetes; aos 3–5, 6–12 e 13–17 anos aplicam-se descontos crescentes. A base é uma família de 2 adultos e 3 crianças de 6–12 anos, a 1800 € no nível Económico.</div>
+</div>
+</section>
+
+<section id="preparativos" style="padding-bottom:24px">
+<h2>Preparativos antes da viagem</h2>
+<div class="count" id="prepCount" style="margin-top:10px">0% concluído</div>
+<div class="prog"><i id="prepBar"></i></div>
+<ul class="chk" id="prepList" style="grid-template-columns:1fr"></ul>
+</section>
+</div>
+<footer><div class="wrap"><b>Making memories together.</b><span>15 — 20 JAN 2027 · ESPANHA</span></div></footer>
+
+<script src="config.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in (attrs||{})){if(k==='text')e.textContent=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(function(c){e.appendChild(c)});return e}
+
+/* ---------- Checklists (per visitor, kept in this browser) ---------- */
+function checklist(id,items,key,onChange){
+  var ul=$(id),st=store(key)||[];
+  items.forEach(function(t,i){
+    var cb=el('input',{type:'checkbox',id:key+i}),sp=el('span',{text:t});cb.checked=!!st[i];
+    cb.addEventListener('change',function(){st[i]=cb.checked;store(key,st);onChange(st.filter(Boolean).length,items.length)});
+    ul.appendChild(el('li',{},[el('label',{},[cb,sp])]))});
+  onChange(st.filter(Boolean).length,items.length);
+}
+checklist('snowList',['Casacos impermeáveis','Calças de neve','Botas impermeáveis','Luvas e gorros','Roupa térmica','Meias e roupa extra','Protetor solar e óculos','Correntes de neve compatíveis'],'snow',function(n,t){$('snowCount').textContent=n+'/'+t});
+checklist('prepList',['Reservar alojamento com estacionamento','Comprar bilhetes para o Palácio Real','Comprar bilhetes para o Museu das Ilusões','Reservar visita ao Alcázar','Comprar bilhetes para o Bernabéu','Confirmar abertura da estação de esqui','Reservar aulas e equipamento de esqui','Verificar regras de circulação em Madrid','Verificar meteorologia e condições das estradas'],'prep',function(n,t){var p=Math.round(n/t*100);$('prepCount').textContent=p+'% concluído';$('prepBar').style.width=p+'%'});
+
+/* ---------- Composition editor (adults + children with ages) ---------- */
+function compEditor(root,state,onChange,opts){
+  opts=opts||{};
+  function draw(){
+    root.textContent='';
+    var box=el('div',{class:'comp'});
+    function stepper(label,get,set,min,max){
+      var out=el('output',{text:String(get())}),minus=el('button',{type:'button','aria-label':'Menos '+label,text:'−'}),plus=el('button',{type:'button','aria-label':'Mais '+label,text:'+'});
+      minus.onclick=function(){if(get()>min){set(get()-1);draw();onChange()}};
+      plus.onclick=function(){if(get()<max){set(get()+1);draw();onChange()}};
+      return el('div',{class:'r'},[el('label',{text:label}),el('div',{class:'step'},[minus,out,plus])]);
+    }
+    box.appendChild(stepper('Adultos',function(){return state.adults},function(v){state.adults=v},1,10));
+    box.appendChild(stepper('Crianças',function(){return state.kids.length},function(v){while(state.kids.length<v)state.kids.push(8);state.kids.length=v},0,10));
+    if(state.kids.length){
+      var ages=el('div',{class:'ages'});
+      state.kids.forEach(function(a,i){
+        var sel=el('select',{id:(opts.pre||'c')+'age'+i});
+        for(var n=0;n<=17;n++){var o=el('option',{value:String(n),text:n===0?'< 1 ano':n+(n===1?' ano':' anos')});if(n===a)o.selected=true;sel.appendChild(o)}
+        sel.onchange=function(){state.kids[i]=+sel.value;onChange()};
+        ages.appendChild(el('label',{for:(opts.pre||'c')+'age'+i,text:'Criança '+(i+1)},[sel]));
+      });
+      box.appendChild(el('div',{class:'r'},[el('label',{text:'Idades'}),ages]));
+    }
+    root.appendChild(box);
+  }
+  draw();
+  return {redraw:draw};
+}
+
+/* ---------- Budget model ---------- */
+var LV=[{n:'Económico',m:[1,1,1,1,1,1]},{n:'Intermédio',m:[1.4,1.35,1.2,1.25,1,1]},{n:'Confortável',m:[1.85,1.7,1.4,1.5,1.1,1.2]}];
+var CATS=[['Alojamento','#1f4e79'],['Alimentação','#c8352b'],['Esqui e equipamento','#4a90c2'],['Atrações e bilhetes','#e8a317'],['Energia e portagens','#7a6bb0'],['Estacionamento e metro','#2f7d4f']];
+function wFood(a){return a>=13?1:a>=6?.7:a>=3?.5:.1}
+function wSki(a){return a>=13?1:a>=6?.85:a>=3?.6:0}
+function wAttr(a){return a>=18?1:a>=13?.8:a>=6?.5:a>=3?.2:0}
+function wMetro(a){return a>=18?1:a>=6?.5:0}
+function sumW(f,s){var t=0;for(var i=0;i<s.adults;i++)t+=f(18);s.kids.forEach(function(a){t+=f(a)});return t}
+var REF={adults:2,kids:[8,8,8]};
+var U={food:450/sumW(wFood,REF),ski:300/sumW(wSki,REF),attr:200/sumW(wAttr,REF),metro:30/sumW(wMetro,REF)};
+function compute(s,lv){
+  var p=s.adults+s.kids.length,cars=Math.ceil(p/5),m=LV[lv].m;
+  var base=[(55+15*p)*5,U.food*sumW(wFood,s),U.ski*sumW(wSki,s),U.attr*sumW(wAttr,s),140*cars,30*cars+U.metro*sumW(wMetro,s)];
+  var v=base.map(function(x,i){return Math.round(x*m[i])});
+  return {v:v,total:v.reduce(function(a,b){return a+b},0),p:p,cars:cars};
+}
+var eur=function(n){return n.toLocaleString('pt-PT')+' €'};
+function hbars(root,items,max){
+  root.textContent='';
+  items.forEach(function(it){
+    var trk=el('div',{class:'trk'},[el('i',{style:'width:'+Math.max(1,Math.round(it.val/max*100))+'%;background:'+it.color}),el('em',{text:it.tag||''})]);
+    root.appendChild(el('div',{class:'it'},[el('span',{class:'lab',text:it.label}),el('span',{class:'val',text:eur(it.val)}),trk]));
+  });
+}
+var bud={adults:2,kids:[8,8,8]},lvl=0;
+var saved=store('bud');if(saved&&saved.adults&&Array.isArray(saved.kids)){bud=saved}
+var sl=store('lv');if(sl===0||sl===1||sl===2)lvl=sl;
+function renderBudget(){
+  var r=compute(bud,lvl);
+  $('total').textContent=eur(r.total);
+  $('pp').textContent=eur(Math.round(r.total/r.p));
+  $('pd').textContent=eur(Math.round(r.total/6));
+  $('cars').textContent=String(r.cars);
+  var items=CATS.map(function(c,i){return {label:c[0],val:r.v[i],color:c[1],tag:Math.round(r.v[i]/r.total*100)+'%'}}).sort(function(a,b){return b.val-a.val});
+  hbars($('rows'),items,items[0].val);
+  var all=LV.map(function(l,i){return {label:l.n,val:compute(bud,i).total,color:i===lvl?'#1f4e79':'#9aa4b5'}});
+  hbars($('cmp'),all,all[2].val);
+  document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.lv===lvl))});
+  store('bud',bud);store('lv',lvl);
+}
+var budEd=compEditor($('budComp'),bud,renderBudget,{pre:'b'});
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){lvl=+b.dataset.lv;renderBudget()})});
+renderBudget();
+
+/* ---------- Photos kept inside the page ---------- */
+
+
+/* dotted route from the end of each item's text to its photo */
+function fixLayout(){
+  var lists=document.querySelectorAll('ul.tl');
+  lists.forEach(function(ul){
+    ul.style.paddingBottom='';
+    var items=[].slice.call(ul.children).filter(function(n){return n.tagName==='LI'});
+    items.forEach(function(li){li.style.paddingRight=''});
+    items.forEach(function(li,idx){
+      var img=li.querySelector('.thumb');if(!img)return;
+      var pr=img.getBoundingClientRect(),pad=parseFloat(getComputedStyle(li).paddingRight)||0;
+      for(var k=0;k<items.length;k++){
+        var o=items[k];if(o===li)continue;
+        var r=o.getBoundingClientRect();
+        if(r.bottom>pr.top+4&&r.top<pr.bottom){
+          var need=r.right-pr.left+16,cur=parseFloat(getComputedStyle(o).paddingRight)||0;
+          if(need>cur)o.style.paddingRight=need+'px';
+        }
+      }
+      var ur=ul.getBoundingClientRect();
+      var over=pr.bottom-ur.bottom+8;
+      var curB=parseFloat(ul.style.paddingBottom)||0;
+      if(over>curB)ul.style.paddingBottom=over+'px';
+    });
+  });
+}
+function drawLines(){
+  fixLayout();
+  var NS='http://www.w3.org/2000/svg';
+  document.querySelectorAll('.tl li:has(.route)').forEach(function(li){
+    var old=li.querySelector('.rline');if(old)old.remove();
+    var img=li.querySelector('.thumb'),tgt=li.querySelector('span')||li.querySelector('b');
+    if(!img||!tgt)return;
+    var lr=li.getBoundingClientRect(),ir=img.getBoundingClientRect();
+    var rg=document.createRange();rg.selectNodeContents(tgt);
+    var rects=rg.getClientRects();if(!rects.length)return;
+    var last=rects[rects.length-1];
+    var sx=last.right-lr.left+8,sy=last.top+last.height/2-lr.top;
+    var ex=ir.left-lr.left+4,ey=ir.top+ir.height/2-lr.top;
+    var dx=ex-sx;if(dx<14)return;
+    var svg=document.createElementNS(NS,'svg');svg.setAttribute('class','rline');svg.setAttribute('aria-hidden','true');
+    var path=document.createElementNS(NS,'path');
+    path.setAttribute('d','M'+sx+' '+sy+' C'+(sx+dx*.2)+' '+(sy-20)+' '+(sx+dx*.4)+' '+(sy+24)+' '+(sx+dx*.62)+' '+(sy+6)+' S'+(ex-dx*.1)+' '+(ey-14)+' '+ex+' '+ey);
+    var c=document.createElementNS(NS,'circle');c.setAttribute('cx',ex);c.setAttribute('cy',ey);c.setAttribute('r','4');
+    svg.appendChild(path);svg.appendChild(c);li.insertBefore(svg,li.firstChild);
+  });
+}
+
+document.querySelectorAll('img.thumb').forEach(function(i){
+  i.addEventListener('click',function(){
+    var o=el('div',{class:'lb',role:'dialog','aria-modal':'true','aria-label':i.alt}),im=el('img',{src:i.src,alt:i.alt});
+    o.appendChild(im);
+    function close(){o.remove();document.removeEventListener('keydown',k)}
+    function k(e){if(e.key==='Escape')close()}
+    o.addEventListener('click',close);document.addEventListener('keydown',k);document.body.appendChild(o);
+  });
+});
+drawLines();window.addEventListener('load',drawLines);window.addEventListener('resize',drawLines);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawLines);
+
+/* ---------- Caravan cars ---------- */
+var COLORS=['#e8564a','#3d8fd1','#f0b429','#4cae6b','#9b6bd1','#f08a4b','#2bb5b0'];
+function head(cx,cy,r,col){return '<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="'+col+'" stroke="#1d2433" stroke-width="1.5"/>'}
+function carSVG(f,i){
+  var c=COLORS[i%COLORS.length],h='',people=[],k;
+  for(k=0;k<f.adults;k++)people.push('a');
+  (f.kids||[]).forEach(function(){people.push('k')});
+  var shown=people.slice(0,5);
+  shown.forEach(function(t,j){h+=head(126+j*17,t==='a'?44:49,t==='a'?7:5.5,t==='a'?'#ffd9b0':'#ffe8c9')});
+  var extra=people.length>5?'<text x="203" y="46" font-size="11" font-weight="700" fill="#1d2433">+'+(people.length-5)+'</text>':'';
+  return '<svg viewBox="0 0 220 104" role="img" aria-label="Carro com caravana">'+
+  '<rect x="6" y="30" width="86" height="46" rx="18" fill="#fff" stroke="#1d2433" stroke-width="2.5"/>'+
+  '<rect x="6" y="52" width="86" height="8" fill="'+c+'" opacity=".9"/>'+
+  '<rect x="18" y="38" width="26" height="16" rx="4" fill="#bfe3f7" stroke="#1d2433" stroke-width="2"/>'+
+  '<rect x="52" y="38" width="26" height="16" rx="4" fill="#bfe3f7" stroke="#1d2433" stroke-width="2"/>'+
+  '<line x1="92" y1="70" x2="104" y2="70" stroke="#1d2433" stroke-width="3"/>'+
+  '<path d="M104 70 L104 52 Q104 40 118 36 L134 22 Q138 18 146 18 L180 18 Q190 18 194 30 L200 42 Q214 44 214 58 L214 72 Z" fill="'+c+'" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/>'+
+  '<path d="M114 40 L128 27 Q131 25 136 25 L196 25 Q196 40 196 40Z" fill="#bfe3f7" stroke="#1d2433" stroke-width="2"/>'+
+  h+extra+
+  '<circle cx="46" cy="78" r="10" fill="#2a2f3a" stroke="#1d2433" stroke-width="2"/><circle cx="46" cy="78" r="4" fill="#d9dde5"/>'+
+  '<circle cx="132" cy="78" r="11" fill="#2a2f3a" stroke="#1d2433" stroke-width="2"/><circle cx="132" cy="78" r="4.5" fill="#d9dde5"/>'+
+  '<circle cx="190" cy="78" r="11" fill="#2a2f3a" stroke="#1d2433" stroke-width="2"/><circle cx="190" cy="78" r="4.5" fill="#d9dde5"/>'+
+  '<circle cx="211" cy="62" r="3" fill="#ffe27a" stroke="#1d2433" stroke-width="1.5"/>'+
+  '</svg>';
+}
+var CFG=window.APP_CONFIG||{};
+var tokens=store('tokens')||{};
+function apiList(){return fetch(CFG.SCRIPT_URL+'?action=list',{cache:'no-store'}).then(function(r){return r.json()})}
+function apiPost(o){return fetch(CFG.SCRIPT_URL,{method:'POST',body:JSON.stringify(o)}).then(function(r){return r.json()})}
+function renderConvoy(list){
+  var box=$('convoy');box.textContent='';
+  var fams=0,ppl=0,ad=0,ch=0;
+  if(!list.length){box.appendChild(el('div',{class:'emptycar',text:'Ainda ninguém confirmou. Sê a primeira família na estrada.'}))}
+  list.forEach(function(f,i){
+    var kids=Array.isArray(f.kids)?f.kids:[],a=+f.adults||1;fams++;ad+=a;ch+=kids.length;ppl+=a+kids.length;
+    var w=el('div',{class:'fam'});
+    w.innerHTML=carSVG({adults:a,kids:kids},i);
+    w.appendChild(el('div',{class:'nm',text:String(f.name||'Família')}));
+    w.appendChild(el('div',{class:'ct',text:a+(a===1?' adulto':' adultos')+' · '+kids.length+(kids.length===1?' criança':' crianças')}));
+    if(tokens[f.id]){
+      var rm=el('button',{class:'rm',type:'button','aria-label':'Remover '+String(f.name||'família'),text:'×'});
+      rm.onclick=function(){
+        if(!window.confirm('Remover a confirmação desta família?'))return;
+        apiPost({action:'delete',id:f.id,token:tokens[f.id]}).then(function(){delete tokens[f.id];store('tokens',tokens);refresh()}).catch(function(){});
+      };
+      w.appendChild(rm);
+    }
+    box.appendChild(w);
+  });
+  $('cFam').textContent=fams+(fams===1?' família':' famílias');
+  $('cPeople').textContent=ppl+(ppl===1?' pessoa confirmada':' pessoas confirmadas');
+  $('cSplit').textContent=ad+(ad===1?' adulto':' adultos')+' · '+ch+(ch===1?' criança':' crianças');
+}
+var failed=false;
+function refresh(){
+  if(!CFG.SCRIPT_URL){renderConvoy([{id:'demo',name:'Família Garrão (exemplo)',adults:2,kids:[8,8,8]}]);return Promise.resolve()}
+  return apiList().then(function(r){if(!r||!r.ok)throw 0;failed=false;renderConvoy(r.families||[])}).catch(function(){
+    if(!failed){failed=true;$('rsvpHint').textContent='Não foi possível ler as confirmações agora. Tenta recarregar daqui a pouco.'}
+  });
+}
+renderConvoy([]);
+
+/* ---------- RSVP form ---------- */
+var rs={adults:2,kids:[]};
+function buildRsvp(){
+  var f=$('rsvpForm');f.textContent='';
+  var name=el('input',{type:'text',id:'famName',maxlength:'40',placeholder:'Ex.: Família Silva'});
+  var edHost=el('div',{id:'rsvpComp'});
+  var send=el('button',{type:'button',class:'btn',text:'Confirmar presença'});
+  var use=el('button',{type:'button',class:'btn alt',text:'Copiar para o orçamento'});
+  var msg=el('p',{class:'hint',id:'rsvpMsg'});
+  f.appendChild(el('div',{class:'comp'},[el('div',{class:'r'},[el('label',{for:'famName',text:'Família'}),name])]));
+  f.appendChild(edHost);
+  var ed=compEditor(edHost,rs,function(){},{pre:'r'});
+  f.appendChild(el('div',{class:'r',style:'display:flex;gap:10px;flex-wrap:wrap;margin-top:12px'},[send,use]));
+  f.appendChild(msg);
+  use.onclick=function(){bud.adults=rs.adults;bud.kids=rs.kids.slice();budEd.redraw();renderBudget();msg.textContent='Composição copiada para o orçamento.'};
+  var wa=el('button',{type:'button',class:'btn alt',text:'Enviar por WhatsApp'});
+  f.insertBefore(wa,msg);
+  wa.onclick=function(){
+    var n=name.value.trim()||'Família';
+    var kids=rs.kids.length?(rs.kids.length+(rs.kids.length===1?' criança':' crianças')+' ('+rs.kids.map(function(a){return a<1?'<1 ano':a+' anos'}).join(', ')+')'):'sem crianças';
+    var t=n+': confirmamos a presença na road trip a Espanha, 15 a 20 de janeiro de 2027. '+rs.adults+(rs.adults===1?' adulto':' adultos')+' e '+kids+'.';
+    var num=String(CFG.WHATSAPP||'').replace(/\D/g,'');
+    window.open('https://wa.me/'+num+'?text='+encodeURIComponent(t),'_blank','noopener');
+  };
+  send.onclick=function(){
+    var n=name.value.trim();
+    if(!n){msg.textContent='Escreve o nome da família.';return}
+    if(!CFG.SCRIPT_URL){msg.textContent='A confirmação direta ainda não está ligada. Usa o botão do WhatsApp.';return}
+    var tok=Math.random().toString(36).slice(2)+Date.now().toString(36);
+    send.disabled=true;msg.textContent='A enviar…';
+    apiPost({action:'add',name:n,adults:rs.adults,kids:rs.kids.slice(),token:tok}).then(function(r){
+      if(!r||!r.ok)throw 0;
+      tokens[r.id]=tok;store('tokens',tokens);
+      msg.textContent='Confirmado. A vossa caravana já está na estrada.';
+      return refresh();
+    }).catch(function(){msg.textContent='Não foi possível enviar. Tenta de novo ou usa o WhatsApp.'}).then(function(){send.disabled=false});
+  };
+}
+buildRsvp();
+
+refresh();setInterval(refresh,30000);
+})();
+</script>
+</body>
+</html>
