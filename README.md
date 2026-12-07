@@ -14,4 +14,4 @@ Site estático (GitHub Pages). As confirmações ficam numa folha Google, ligada
 
 ## Fotos
 
-Ficam em `img/`. A foto do Aqueduto (`aqueduto.jpg`) tem marca de água da Alamy: trocar por uma foto livre antes de divulgar.
+Ficam em `img/`. A foto do Aqueduto (`aqueduto-2.jpg`) tem marca de água da Alamy: trocar por uma foto livre antes de divulgar.
